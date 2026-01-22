@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css"
+    />
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+    <title>Vishal Dev - Programming Notes Hub</title>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <a href="#" class="navbar__logo">VISHAL DEV</a>
+      <div class="navbar__menu">
+        <a href="#" class="navbar__link">Home</a>
+        <a href="#" class="navbar__link">Notes</a>
+        <a href="#" class="navbar__link">Experience </a>
+        <a href="#" class="navbar__link">Contect</a>
+      </div>
+
+      <div class="navbar__actions">
+        <button class="search-btn" id="searchBtn"><i class="ri-search-line"></i></button>
+        <button class="theme-toggle" id="themeToggle"><i class="ri-moon-line"></i></button>
+        <div class="navbar__location">
+          <h5>India, Noida (U.P.)</h5>
+          <p id="currentTime">6:18:31 am</p>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+      <div class="search-modal__content">
+        <button class="search-modal__close" id="closeSearch">&times;</button>
+        <h2>Search Notes</h2>
+        <input type="text" id="searchInput" placeholder="Search by language, topic, or keyword..." class="search-input">
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <section class="hero">
+      <div class="hero__content" data-aos="fade-right" data-aos-duration="1000">
+        <img src="assets/1.jpeg" alt="Profile Image" class="hero__image" />
+        <h2>Hello! I'm Vishal</h2>
+      </div>
+
+      <div class="hero__intro" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+        <h3>Multiple Programming <br> <span id="typed-text"></span></h3>
+        <p>
+          Easy-to-understand and fully detailed programming notes for beginners and advanced developers.
+        </p>
+        <div class="hero__actions">
+          <button class="btn" id="workWithMe">Work With Me</button>
+          <button class="btn btn--secondary" id="portfolioBtn">See My Portfolio</button>
+        </div>
+      </div>
+
+      <div class="hero__socials" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+        <a href="#" class="social-link" data-tooltip="Instagram"><i class="ri-instagram-line"></i></a>
+        <a href="#" class="social-link" data-tooltip="Dribbble"><i class="ri-dribbble-line"></i></a>
+        <a href="#" class="social-link" data-tooltip="LinkedIn"><i class="ri-linkedin-box-line"></i></a>
+        <a href="#" class="social-link" data-tooltip="YouTube"><i class="ri-youtube-line"></i></a>
+      </div>
+    </section>
+
+    <section class="skills">
+      <div class="skills__desc" data-aos="fade-right" data-aos-duration="1000">
+        <h3>
+          A collection of programming notes, best practices, and essential tools
+          to help developers learn faster and build better projects.
+        </h3>
+        <div class="skills__actions">
+          <button class="btn" id="workBtn">Work With Me</button>
+          <button class="btn btn--secondary" id="emailBtn">Send Email</button>
+        </div>
+      </div>
+
+      <div class="skills__stats" data-aos="fade-left" data-aos-duration="1000">
+        <i class="ri-codepen-line"></i>
+        <div class="skill__info">
+          <h5 class="counter" data-target="45">0</h5>
+          <p>JavaScript Notes</p>
+        </div>
+        <i class="ri-reactjs-line"></i>
+        <div class="skill__info">
+          <h5 class="counter" data-target="12">0</h5>
+          <p>Free Notes</p>
+        </div>
+        <div class="skill__info">
+          <h5 class="counter" data-target="20">0</h5>
+          <p>Python Notes</p>
+        </div>
+        <i class="ri-rocket-line"></i>
+        <div class="skill__info">
+          <h5 class="counter" data-target="20">0</h5>
+          <p>React Notes</p>
+        </div>
+        <i class="ri-remote-control-line"></i>
+      </div>
+    </section>
+
+    <section class="showcase" id="show">
+      <div class="showcase__header" data-aos="fade-up" data-aos-duration="1000">
+        <h3>I Can Help You With Useful Notes</h3>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+          <button class="filter-btn" data-filter="language">Languages</button>
+        </div>
+      </div>
+
+      <div class="showcase_categories">
+        <section class="category">
+          <div class="category__header">
+            <div class="category__title">
+              <i class="ri-macbook-line"></i>
+              <h4>Programming Notes</h4>
+            </div>
+            <div class="category__desc">
+              <p>
+                Easy-to-understand programming notes designed to simplify complex topics and support consistent learning for beginners and developers.
+              </p>
+           
+            </div>
+          </div>
+
+          <div class="category__projects">
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-category="language">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="python"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="python"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/Python.jpeg"
+                alt="Portfolio 1"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>PYTHON</h5>
+                <p>20 Pages</p>
+              </div>
+              <p class="project-card__desc">
+                Python notes designed to explain concepts clearly, from basics
+                to advanced topics. Includes examples, tips, and best practices
+                to support learning, problem-solving, and project development.
+              </p>
+              <a href="Notes/python.pdf" download>
+                <button class="btn download-btn" data-note="Python">Download Notes</button>
+              </a>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="100" data-category="frontend">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="html"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="html"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/html.jpeg"
+                alt="Portfolio 2"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>HTML & CSS</h5>
+                <p>26 Pages</p>
+              </div>
+              <p class="project-card__desc">
+                Easy-to-understand HTML and CSS notes designed for beginners, focusing on structure, styling, and real-world website design techniques.
+              </p>
+              <a href="Notes/Html & CSS.pdf" download>
+                <button class="btn download-btn" data-note="HTML & CSS">Download Notes</button>
+              </a>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="200" data-category="frontend">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="js"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="js"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/java script.jpeg"
+                alt="Portfolio 3"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>JAVA SCRIPT</h5>
+                <p>45 Pages</p>
+              </div>
+              <p class="project-card__desc">
+                This JavaScript book takes you from fundamentals to advanced topics, including DOM manipulation, events, APIs, and asynchronous programming.
+              </p>
+              <a href="Notes/JS Notes.pdf" download>
+                <button class="btn download-btn" data-note="JavaScript">Download Notes</button>
+              </a>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="300" data-category="backend">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="sql"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="sql"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/sql.jpeg"
+                alt="Portfolio 4"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>SQL</h5>
+                <p>58 Pages</p>
+              </div>
+              <p class="project-card__desc">
+                 Well-structured SQL notes with clear explanations, practical examples, and optimized queries for working with real-world databases  </p>
+              <a href="Notes/sql.pdf" download>
+                <button class="btn download-btn" data-note="SQL">Download Notes</button>
+              </a>
+            </div>
+          </div>
+        </section>
+ <section class="category">
+          <div class="category__projects">
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-category="frontend">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="tailwind"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="tailwind"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/tailwind css.jpeg"
+                alt="NFT Landing"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>Tailwind CSS</h5>
+                <p>August 2023</p>
+              </div>
+              <p class="project-card__desc">
+                Easy-to-follow Tailwind CSS notes that explain utility classes, customization, and best practices for building real-world web projects.
+              </p>
+               <a href="Notes/tailwind-css.pdf" download>
+                <button class="btn download-btn" data-note="Tailwind CSS">Download Notes</button>
+              </a>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="100" data-category="language">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="cpp"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="cpp"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/C++.jpeg"
+                alt="Music Platform"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>C++</h5>
+                <p>August 2023</p>
+              </div>
+              <p class="project-card__desc">
+                Well-structured C++ notes with clear explanations, core programming concepts, and practical examples for building efficient and high-performance applications.
+              </p>
+               <a href="Notes/c--.pdf" download>
+                <button class="btn download-btn" data-note="C++">Download Notes</button>
+              </a>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="200" data-category="backend">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="php"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="php"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/php.jpg"
+                alt="Crypto Market"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>P.H.P.</h5>
+                <p>August 2023</p>
+              </div>
+              <p class="project-card__desc">
+                Comprehensive PHP notes focusing on backend logic, CRUD operations, security practices, and optimized web development techniques.
+              </p>
+               <a href="Notes/php.pdf" download>
+                <button class="btn download-btn" data-note="PHP">Download Notes</button>
+              </a>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="300" data-category="frontend">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="bootstrap"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="bootstrap"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/Bootstrap.jpg"
+                alt="Jobs Platform"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>Bootstrap</h5>
+                <p>August 2023</p>
+              </div>
+              <p class="project-card__desc">
+                Well-structured Bootstrap notes with clear explanations, responsive layout techniques, and practical examples for building modern, mobile-first websites.
+              </p>
+               <a href="Notes/Bootstrap.pdf" download>
+                <button class="btn download-btn" data-note="Bootstrap">Download Notes</button>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="showcase_categories">
+        <section class="category">
+          <div class="category__projects">
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-category="frontend">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="react"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="react"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/React.jpg"
+                alt="NFT Landing"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>React</h5>
+                <p>August 2023</p>
+              </div>
+              <p class="project-card__desc">
+                Learn React by building—master components, state, and hooks while creating smooth, dynamic web apps that feel alive.
+              </p>
+               <a href="Notes/JS Notes.pdf" download>
+                <button class="btn download-btn" data-note="React">Download Notes</button>
+              </a>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="100" data-category="language">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="c"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="c"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/C Language.jpg"
+                alt="Music Platform"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>C Language</h5>
+                <p>August 2023</p>
+              </div>
+              <p class="project-card__desc">
+               A beginner-friendly C guide that builds strong programming foundations through clear concepts and practical coding examples.
+              </p>
+               <a href="Notes/c--.pdf" download>
+                <button class="btn download-btn" data-note="C Language">Download Notes</button>
+              </a>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="200" data-category="backend">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="dbms"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="dbms"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/dbms.jpg"
+                alt="Crypto Market"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>D.B.M.S.</h5>
+                <p>August 2023</p>
+              </div>
+              <p class="project-card__desc">
+                Understand DBMS concepts through clear explanations, real-world database scenarios, and structured design principles.
+              </p>
+               <a href="Notes/" download>
+                <button class="btn download-btn" data-note="DBMS">Download Notes</button>
+              </a>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="300" data-category="language">
+              <div class="card-actions">
+                <button class="bookmark-btn" data-note="java"><i class="ri-bookmark-line"></i></button>
+                <button class="like-btn" data-note="java"><i class="ri-heart-line"></i></button>
+              </div>
+              <img
+                src="assets/Core java.jpeg"
+                alt="Jobs Platform"
+                class="project-card__image"
+              />
+              <div class="project-card__info">
+                <h5>CORE JAVA</h5>
+                <p>August 2023</p>
+              </div>
+              <p class="project-card__desc">
+                A strong foundation in Core Java covering object-oriented concepts, syntax, and standard libraries with practical coding examples.
+              </p>
+               <a href="Notes/Core-java-material.pdf" download>
+                <button class="btn download-btn" data-note="Core Java">Download Notes</button>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+
+
+    <section class="career">
+      <div class="career__jobs" data-aos="fade-right" data-aos-duration="1000">
+        <h3>Work Experience</h3>
+        <div class="job">
+          <i class="ri-pen-nib-line"></i>
+          <div class="job__info">
+            <h5>Frontend Developer at <span>Blue Pink Creatives</span></h5>
+            <p>December 2024 - May 2025</p>
+          </div>
+        </div>
+        <div class="job">
+          <i class="ri-reactjs-fill"></i>
+          <div class="job__info">
+            <h5>React Developer at <span>Tak Technologies</span></h5>
+            <p>May 2025 – December 2025</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="career__awards" data-aos="fade-left" data-aos-duration="1000">
+        <h3>Qualifications</h3>
+        <div class="award">
+          <div>
+            <i class="ri-medal-fill"></i>
+            <div class="award__info">
+              <h5>BCA at <span>SunderDeep group of institutions</span></h5>
+              <p>2021 - 2024</p>
+            </div>
+          </div>
+          <a href="#"><i class="ri-external-link-line"></i></a>
+        </div>
+        <div class="award">
+          <div>
+            <i class="ri-javascript-line"></i>
+            <div class="award__info">
+              <h5>ADFA at <span>I-Cat</span></h5>
+              <p> March - 2020</p>
+            </div>
+          </div>
+          <a href="#"><i class="ri-external-link-line"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" data-aos="fade-up" data-aos-duration="1000">
+      <h5>All the best !</h5>
+      <h2>Easy and Detailed Notes!</h2>
+      <p>Phone: <span>+9336********</span></p>
+      <p>E-mail: <span>nishadv299@gmail.com</span></p>
+    </section>
+
+    <footer class="Footer">
+      <div class="vishal">
+        <div class="vishal_screen" id="vishalscreen">
+          <span class="visha">Vishal Nishad Dev</span>
+          <small id="vishalstats">MODE LIGHT</small>
+        </div>
+        <div class="vishalbuttons">
+          <button class="vbtn top" id="vishalstatus" onclick="window.scrollTo({top,behavior:'smooth'})">Home</button>
+          <button class="vbtn vk" onclick="scrollToshowcase()">Notes</button>
+          <button class="vbtn info">Experience</button>
+          <button class="vbtn pe" id="accentbtn">Contect</button>
+        </div>
+        <p class="vishalcopy">© 2025 All Right Reserved Developer Vishal Nishad.</p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
